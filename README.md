@@ -1,4 +1,4 @@
-# Trabajo Práctico N.° 7: Introducción a Databricks y Procesamiento de Datos con Apache Spark
+# Databricks y Procesamiento de Datos con Apache Spark
 
 **Universidad Nacional de Cuyo UNCUYO — Instituto Tecnológico Universitario ITU**  
 **Cátedra:** Análisis de Datos en la Nube  
